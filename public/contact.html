@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact TinyBloom</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #f8f9f4, #fff3f8);
+      color: #1f243b;
+      line-height: 1.7;
+      padding: 30px 18px;
+      min-height: 100vh;
+    }
+
+    .page { max-width: 950px; margin: 0 auto; }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+
+    .brand {
+      font-size: 2rem;
+      font-weight: 900;
+      color: #f45aa6;
+      text-decoration: none;
+    }
+
+    .back {
+      background: #fff;
+      color: #f45aa6;
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    }
+
+    .card {
+      background: rgba(255,255,255,0.92);
+      border-radius: 34px;
+      padding: 45px;
+      box-shadow: 0 25px 70px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #fef0f7;
+      color: #f45aa6;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      line-height: 1.1;
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: #555d70;
+      font-size: 1.1rem;
+      max-width: 650px;
+      margin: 0 auto 20px;
+    }
+
+    .contactBox {
+      margin-top: 30px;
+      background: #fff7fb;
+      border-radius: 28px;
+      padding: 35px;
+    }
+
+    .email {
+      display: inline-block;
+      color: #f45aa6;
+      font-weight: 900;
+      font-size: 1.3rem;
+      margin-top: 10px;
+      word-break: break-word;
+    }
+
+    .homeBtn {
+      display: inline-block;
+      margin-top: 30px;
+      background: #f45aa6;
+      color: white;
+      padding: 15px 28px;
+      border-radius: 18px;
+      font-weight: 900;
+      text-decoration: none;
+      box-shadow: 0 16px 35px rgba(244,90,166,0.28);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #7b8191;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 700px) {
+      .topbar { flex-direction: column; gap: 16px; }
+      .card { padding: 28px; border-radius: 28px; }
+      h1 { font-size: 2.2rem; }
+      .brand { font-size: 1.7rem; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <div class="topbar">
+      <a class="brand" href="/">🌱 TinyBloom</a>
+      <a class="back" href="/">← Back to Home</a>
+    </div>
+
+    <main class="card">
+      <span class="badge">Support</span>
+      <h1>Contact TinyBloom</h1>
+
+      <p>
+        We would love to hear from you. For questions, support, privacy requests,
+        or app information, please contact us using the email below.
+      </p>
+
+      <div class="contactBox">
+        <h2>Support Email</h2>
+        <a class="email" href="mailto:support.tinybloom@gmail.com">
+          support.tinybloom@gmail.com
+        </a>
+      </div>
+
+      <a class="homeBtn" href="/">Back to TinyBloom</a>
+    </main>
+
+    <footer>© 2026 TinyBloom</footer>
+  </div>
+</body>
+</html>
